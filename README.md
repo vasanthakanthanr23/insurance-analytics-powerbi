@@ -6,7 +6,7 @@
 ![NLP](https://img.shields.io/badge/NLP-Sentiment%20Analysis-blueviolet?style=for-the-badge)
 
 ## Dashboard Link
-🔗 [View Dashboard](https://app.powerbi.com/reportEmbed?reportId=e1a76199-7f5a-441c-a420-52e019fc75f8&autoAuth=true&ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f)
+🔗 [View Dashboard](https://app.powerbi.com/reportEmbed?reportId=e1a76199-7f5a-441c-a420-52e019fc75f8&autoAuth=true&ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&actionBarEnabled=true)
 
 ---
 
